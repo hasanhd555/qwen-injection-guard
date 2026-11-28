@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Fine-tuned guardrail: downloaded from Hugging Face (see README), 1.1 GB
+models/
+
+# Local Claude Code settings
+.claude/settings.local.json
